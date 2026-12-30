@@ -1,0 +1,44 @@
+{
+  "title": "Midnight Escape",
+  "aspect": "9:16",
+  "scenes": [
+    {
+      "scene_id": 1,
+      "speaker": "narrator",
+      "narration": "At midnight, the server lights went dead.",
+      "emotion": "scared",
+      "background": "dark_hallway",
+      "camera": "shake",
+      "tags": [
+        "intro",
+        "horror"
+      ],
+      "sfx": null
+    },
+    {
+      "scene_id": 2,
+      "speaker": "hero",
+      "narration": "We have to run before the elevator locks!",
+      "emotion": "scared",
+      "background": "lobby",
+      "camera": "zoom_in",
+      "tags": [
+        "chase"
+      ],
+      "sfx": "whoosh.wav"
+    },
+    {
+      "scene_id": 3,
+      "speaker": "villain",
+      "narration": "You never should have opened that door.",
+      "emotion": "scared",
+      "background": "dark_hallway",
+      "camera": "shake",
+      "tags": [
+        "horror",
+        "reveal"
+      ],
+      "sfx": "stinger.wav"
+    }
+  ]
+}

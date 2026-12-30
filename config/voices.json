@@ -1,0 +1,5 @@
+{
+    "narrator": { "voice": "en-US-GuyNeural", "rate": "+0%" },
+    "hero": { "voice": "en-US-ChristopherNeural", "rate": "+0%" },
+    "villain": { "voice": "en-US-DavisNeural", "rate": "+0%" }
+}
